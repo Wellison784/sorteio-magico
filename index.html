@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteio Mágico 🔮</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="game-card">
+        <header>
+            <h1>Sorteio Mágico</h1>
+            <p id="instruction">Pense em um número de 1 a 60 e não me conte!</p>
+        </header>
+
+        <main id="game-area">
+            <div class="table-container">
+                <h3>O seu número está nesta tabela?</h3>
+                <div id="number-grid" class="grid"></div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-yes" onclick="handleAnswer(true)">SIM</button>
+                <button class="btn btn-no" onclick="handleAnswer(false)">NÃO</button>
+            </div>
+        </main>
+
+        <section id="result-screen" class="hidden">
+            <div class="reveal-box">
+                <h2 id="final-title">Lendo seus pensamentos...</h2>
+                <div id="loading" class="hidden">🪄 Analisando sua mente...</div>
+                <div id="final-number" class="hidden">0</div>
+            </div>
+            
+            <button class="btn btn-restart" onclick="restartGame()">Jogar Novamente</button>
+        </section>
+        
+        <footer id="footer-step">Etapa: <span id="current-step">1</span> de 6</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
